@@ -4,7 +4,8 @@
 通信環境や維持費に左右されず、日常の中で長く使い続けられる仕組みづくりに関心があります。
 
 - **Portfolio**: [hukang.catzz.work](https://hukang.catzz.work/)
-- **Main Project**: [Flow Studio](https://flowstudio.catzz.work/ja) — オフライン優先（IndexedDB / Yjs CRDT）の軽量ワークスペース
+- **Flow Studio**: [flowstudio.catzz.work/ja](https://flowstudio.catzz.work/ja) — オフライン優先（IndexedDB / Yjs CRDT）の軽量ワークスペース
+- **Catzz Works**: [catzz.work/ja](https://catzz.work/ja/) — イラストレーター Catzz 氏向けの非営利・自動同期アーカイブ（4言語対応・2年継続運用）
 
 ---
 
